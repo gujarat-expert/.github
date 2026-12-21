@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.gujaratexpert.com/"><img src="https://github.com/GujaratExpert-Official.png" width="150" alt="Gujarat Expert logo"></a>
+  <a href="https://www.gujaratexpert.com/"><img src="https://github.com/gujarat-expert.png" width="150" alt="Gujarat Expert logo"></a>
 </p>
 
 <h1 align="center">Gujarat Expert</h1>
@@ -17,7 +17,7 @@
   <a href="https://www.facebook.com/GujaratExpert/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://www.youtube.com/@gujaratexpert4064"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://x.com/GujaratExpert"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://github.com/login?return_to=%2FGujaratExpert-Official"><img src="https://img.shields.io/github/followers/GujaratExpert-Official?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
+  <a href="https://github.com/login?return_to=%2Fgujarat-expert"><img src="https://img.shields.io/github/followers/gujarat-expert?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
 </p>
 
 ---
