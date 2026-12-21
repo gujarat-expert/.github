@@ -13,38 +13,24 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Since-2010-f97316?style=flat-square" alt="Since 2010">
-  <img src="https://img.shields.io/badge/Happy_travellers-12%2C000%2B-dc2626?style=flat-square" alt="12,000+ travellers">
-  <img src="https://img.shields.io/badge/Google-4.5%E2%98%85-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google 4.5">
-  <img src="https://img.shields.io/badge/Excellence_Award-2021-ca8a04?style=flat-square" alt="Excellence Award 2021">
-  <img src="https://img.shields.io/badge/Gujarat_Tourism-Registered-15803d?style=flat-square" alt="Gujarat Tourism registered">
+  <sub>🏛️ Gujarat Tourism registered &nbsp;·&nbsp; 🏆 Excellence Award 2021 &nbsp;·&nbsp; ⭐ 4.5 on Google &nbsp;·&nbsp; 🙏 12,000+ travellers since 2010</sub>
 </p>
 
 <p align="center">
-  <a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Website-gujaratexpert.com-C8102E?style=for-the-badge" alt="Website"></a>
-  <a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/WhatsApp-Chat%20with%20us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="tel:+918700422471"><img src="https://img.shields.io/badge/Call-%2B91%2087004%2022471-F59E0B?style=for-the-badge" alt="Call"></a>
+  <a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Visit_website-gujaratexpert.com-ea580c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit website"></a>
+  <a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/WhatsApp-Chat_now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="tel:+918700422471"><img src="https://img.shields.io/badge/Call-+91_87004_22471-1f2937?style=for-the-badge&logo=phone&logoColor=white" alt="Call"></a>
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.gujarat.expert"><img src="https://img.shields.io/badge/Android_App-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+  <a href="https://www.instagram.com/gujaratexpert/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" height="22"></a>
+  <a href="https://www.facebook.com/GujaratExpert/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" height="22"></a>
+  <a href="https://www.youtube.com/@gujaratexpert4064"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" height="22"></a>
+  <a href="https://x.com/GujaratExpert"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" height="22"></a>
+  <a href="https://www.linkedin.com/in/gujaratexpert"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="22"></a>
+  <a href="https://www.pinterest.com/gujarattourim/"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" alt="Pinterest" height="22"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gujarat.expert"><img src="https://img.shields.io/badge/Android_app-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Android app" height="22"></a>
 </p>
-
-<p align="center">
-  <a href="https://www.instagram.com/gujaratexpert/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.facebook.com/GujaratExpert/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://www.youtube.com/@gujaratexpert4064"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://x.com/GujaratExpert"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.linkedin.com/in/gujaratexpert"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.pinterest.com/gujarattourim/"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" alt="Pinterest"></a>
-  <a href="https://github.com/login?return_to=%2Fgujarat-expert"><img src="https://img.shields.io/github/followers/gujarat-expert?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html"><img src="https://img.shields.io/badge/Reviews_on-Tripadvisor-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=black" alt="Gujarat Expert reviews on Tripadvisor"></a>
-</p>
-
----
 
 ## 🙏 About us
 
