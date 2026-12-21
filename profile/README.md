@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:dc2626,100:7c2d12&height=170&section=header&text=Gujarat%20Expert&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Dwarka%20%C2%B7%20Somnath%20%C2%B7%20Gir%20%C2%B7%20Rann%20of%20Kutch%20%C2%B7%20Statue%20of%20Unity&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Gujarat Expert banner">
+
 <p align="center">
   <a href="https://www.gujaratexpert.com/"><img src="https://github.com/gujarat-expert.png" width="150" alt="Gujarat Expert logo"></a>
 </p>
@@ -5,6 +7,18 @@
 <h1 align="center">Gujarat Expert</h1>
 
 <p align="center"><b>Gujarat tours, pilgrimages and holidays, planned by locals who live here. Since 2010.</b></p>
+
+<p align="center">
+  <a href="https://www.gujaratexpert.com/"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=EA580C&center=true&vCenter=true&width=620&lines=%F0%9F%9B%95+Dwarka+%26+Somnath+darshan;%F0%9F%A6%81+Gir+lion+safari;%F0%9F%8F%9C%EF%B8%8F+Rann+Utsav+in+white+desert;%F0%9F%97%BF+Statue+of+Unity+trips;%F0%9F%9A%97+Own+cabs+with+local+drivers" alt="Dwarka, Somnath, Gir, Rann Utsav, Statue of Unity"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Since-2010-f97316?style=flat-square" alt="Since 2010">
+  <img src="https://img.shields.io/badge/Happy_travellers-12%2C000%2B-dc2626?style=flat-square" alt="12,000+ travellers">
+  <img src="https://img.shields.io/badge/Google-4.5%E2%98%85-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google 4.5">
+  <img src="https://img.shields.io/badge/Excellence_Award-2021-ca8a04?style=flat-square" alt="Excellence Award 2021">
+  <img src="https://img.shields.io/badge/Gujarat_Tourism-Registered-15803d?style=flat-square" alt="Gujarat Tourism registered">
+</p>
 
 <p align="center">
   <a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Website-gujaratexpert.com-C8102E?style=for-the-badge" alt="Website"></a>
@@ -32,7 +46,7 @@
 
 ---
 
-## About us
+## 🙏 About us
 
 **Gujarat Expert** is an award-winning, **Gujarat Tourism-registered** travel agency and tour operator from Jetpur, Rajkot district, that works only within Gujarat. Founded by **Ashish Prasad** in 2010, we have spent 16+ years planning trips for 12,000+ travellers: families, couples, senior citizens, pilgrims and private groups.
 
@@ -44,7 +58,18 @@
 
 ✅ Registered with Gujarat Tourism · ✅ Award-winning local tour operator · ✅ 24/7 support and best prices
 
-## Trusted & reviewed
+## 💎 Why travel with us
+
+<table>
+<tr>
+<td align="center" width="25%">🏡<br><b>Local experts</b><br><sub>Based in Jetpur, Saurashtra. Gujarat only.</sub></td>
+<td align="center" width="25%">🚗<br><b>Own fleet</b><br><sub>Sedan, Innova, Tempo Traveller with local drivers</sub></td>
+<td align="center" width="25%">🧘<br><b>Pilgrim friendly</b><br><sub>Darshan timings, senior citizens and families</sub></td>
+<td align="center" width="25%">🕑<br><b>24/7 support</b><br><sub>WhatsApp and call, on the road with you</sub></td>
+</tr>
+</table>
+
+## 🌟 Trusted & reviewed
 
 | | |
 |---|---|
@@ -58,7 +83,7 @@
 <a href="https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html"><img src="https://img.shields.io/badge/TripAdvisor-Reviews-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=white" alt="TripAdvisor reviews"></a>
 <a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Gujarat_Tourism-Registered-15803d?style=for-the-badge" alt="Registered with Gujarat Tourism"></a>
 
-## Most booked packages
+## 🔥 Most booked packages
 
 ### 🛕 Dwarka · Somnath pilgrimage
 
@@ -90,7 +115,7 @@
 
 **Day tours (per vehicle):** Dwarka from ₹3,500 · Sasan Gir from ₹4,500 · Rann Utsav Kutch from ₹2,500 · Vadodara from ₹8,500 · [All Gujarat packages →](https://www.gujaratexpert.com/gujarat-tour-packages/)
 
-## More places we cover
+## 🗺️ More places we cover
 
 | Pilgrimage | Gujarat holidays | Wildlife, desert and more |
 |---|---|---|
@@ -105,13 +130,13 @@
 
 **Also:** [Hotels in Gujarat](https://www.gujaratexpert.com/hotels-in-gujarat/) · [Gujarat car rental](https://www.gujaratexpert.com/gujarat-car-rental-services/) · [Gujarat DMC for travel agents](https://www.gujaratexpert.com/gujarat-dmc/). Airport and railway pickups across Ahmedabad, Rajkot, Jamnagar and Vadodara.
 
-## What we build
+## 💻 What we build
 
 - **[gujaratexpert.com](https://www.gujaratexpert.com/):** tour packages with prices, day-by-day itineraries, hotels in 19 Gujarat cities, car rental, online booking and payment.
 - **[Android app](https://play.google.com/store/apps/details?id=com.gujarat.expert)** on Google Play: browse Gujarat tour packages, talk to our team and book from the phone.
 - **For AI assistants and search:** a public [llms.txt](https://www.gujaratexpert.com/llms.txt), [llms-full.txt](https://www.gujaratexpert.com/llms-full.txt), [OpenAPI description](https://www.gujaratexpert.com/openapi.json) and [XML sitemap](https://www.gujaratexpert.com/sitemap.xml), so tools can read and cite our tours correctly.
 
-## Talk to us
+## 📞 Talk to us
 
 | | |
 |---|---|
@@ -131,3 +156,5 @@ Tell us your dates and travel style, and we send a quote within 2 hours.
   <a href="https://www.gujaratexpert.com/terms-and-conditions/">Terms and conditions</a> ·
   <a href="https://www.gujaratexpert.com/refund-policy/">Refund policy</a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c2d12,50:dc2626,100:f97316&height=110&section=footer" width="100%" alt="">
