@@ -26,6 +26,10 @@
   <a href="https://github.com/login?return_to=%2Fgujarat-expert"><img src="https://img.shields.io/github/followers/gujarat-expert?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html"><img src="https://img.shields.io/badge/Reviews_on-Tripadvisor-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=black" alt="Gujarat Expert reviews on Tripadvisor"></a>
+</p>
+
 ---
 
 ## About us
