@@ -1,41 +1,73 @@
 <p align="center">
-  <a href="https://gujaratexpert.com"><img src="https://github.com/GujaratExpert-Official.png" width="140" alt="Gujarat Expert logo"></a>
+  <a href="https://www.gujaratexpert.com/"><img src="https://github.com/GujaratExpert-Official.png" width="150" alt="Gujarat Expert logo"></a>
 </p>
 
 <h1 align="center">Gujarat Expert</h1>
-<p align="center"><b>Experience, Knowledge, Trust</b><br>Gujarat tour packages, pilgrimages and travel planning from Jetpur, Gujarat</p>
+
+<p align="center"><b>Gujarat tours, pilgrimages and holidays, planned by locals who live here. Since 2010.</b></p>
 
 <p align="center">
-  <a href="https://gujaratexpert.com">Website</a> ·
-  <a href="https://www.instagram.com/gujaratexpert/">Instagram</a> ·
-  <a href="https://www.facebook.com/GujaratExpert/">Facebook</a> ·
-  <a href="https://www.youtube.com/@gujaratexpert4064">YouTube</a> ·
-  <a href="https://x.com/GujaratExpert">X</a>
+  <a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Website-gujaratexpert.com-C8102E?style=for-the-badge" alt="Website"></a>
+  <a href="https://wa.me/917838908606"><img src="https://img.shields.io/badge/WhatsApp-Chat%20with%20us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="tel:+918700422471"><img src="https://img.shields.io/badge/Call-%2B91%2087004%2022471-F59E0B?style=for-the-badge" alt="Call"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/gujaratexpert/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.facebook.com/GujaratExpert/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://www.youtube.com/@gujaratexpert4064"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://x.com/GujaratExpert"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
 </p>
 
 ---
 
-### About us
+## About us
 
-Gujarat Expert is a travel company based in Jetpur, Gujarat. We plan and run tours across Gujarat and India for families, couples, groups and pilgrims, with 12,000+ happy travellers so far.
+**Gujarat Expert** is a travel agency and tour operator from Jetpur, Rajkot district, that works only within Gujarat. Founded by **Ashish Prasad** in 2010, we have spent 16+ years planning trips for 12,000+ travellers: families, couples, senior citizens, pilgrims and private groups.
 
-### What we do
+- **Spiritual journeys:** Dwarka, Somnath, Nageshwar, Panch Dwarka, Jyotirlinga circuits, Jain and Buddhist heritage routes
+- **Wildlife:** Gir National Park lion safari, Devalia and Gujarat wildlife sanctuaries
+- **Culture and landscapes:** Rann of Kutch and Rann Utsav, Statue of Unity at Ekta Nagar, Ahmedabad, Diu, Jamnagar, Porbandar, Palitana
+- **Our own fleet** (sedans, Innova, Tempo Traveller) with local drivers, direct hotel partners, and 24/7 WhatsApp support during the trip
+- A team of around 12 people, speaking Gujarati, Hindi and English
 
-- **Gujarat tour packages:** Dwarka, Somnath, Sasan Gir, Kutch and the Rann of Kutch, Saurashtra, Statue of Unity
-- **Pilgrimage tours:** Panch Dwarka, Dwarka–Somnath yatra and temple circuits
-- **Day sightseeing:** Ahmedabad, Bhuj, Dwarka, Somnath, Statue of Unity
-- **Travel services:** hotel booking, car rental and custom itineraries
+## Where we take you
 
-### Contact
+| Pilgrimage | Gujarat holidays | Wildlife, desert and more |
+|---|---|---|
+| [Dwarka Somnath tours](https://www.gujaratexpert.com/dwarka-somnath-tours/) | [Gujarat tour packages](https://www.gujaratexpert.com/gujarat-tour-packages/) | [Gir jungle safari](https://www.gujaratexpert.com/gir-jungle-safari/) |
+| [Panch Dwarka yatra](https://www.gujaratexpert.com/panch-dwarka-tour/) | [Saurashtra darshan](https://www.gujaratexpert.com/saurashtra-tour-package/) | [Gir tour packages](https://www.gujaratexpert.com/gir-tour-packages/) |
+| [Somnath tour packages](https://www.gujaratexpert.com/somnath-tour-packages/) | [Statue of Unity tours](https://www.gujaratexpert.com/statue-of-unity-tour-packages/) | [Rann Utsav packages](https://www.gujaratexpert.com/rann-utsav-packages/) |
+| [Dwarka tour packages](https://www.gujaratexpert.com/dwarka-tour-packages/) | [Ahmedabad tour packages](https://www.gujaratexpert.com/ahmedabad-tour-packages/) | [Kutch tour packages](https://www.gujaratexpert.com/kutch-tour-packages/) |
+| [Ambaji temple](https://www.gujaratexpert.com/ambaji-temple/) | [Dwarka Somnath Gir Diu](https://www.gujaratexpert.com/dwarka-somnath-gir-diu-tour/) | [Gujarat wildlife safari](https://www.gujaratexpert.com/gujarat-wildlife-safari/) |
+| [All pilgrimage tours](https://www.gujaratexpert.com/pilgrimage-tours/) | [Gujarat tour from Delhi](https://www.gujaratexpert.com/gujarat-tour-package-from-delhi/) | [Kutch Bhuj holiday](https://www.gujaratexpert.com/kutch-bhuj-holiday-package/) |
+
+**One-day sightseeing:** [Ahmedabad](https://www.gujaratexpert.com/ahmedabad-sightseeing-tour/) · [Dwarka](https://www.gujaratexpert.com/dwarka-sightseeing-tour/) · [Somnath](https://www.gujaratexpert.com/somnath-sightseeing-tour/) · [Statue of Unity](https://www.gujaratexpert.com/statue-of-unity-one-day-tour/) · [Bhuj](https://www.gujaratexpert.com/full-day-bhuj-sightseeing-tour/)
+
+**Also:** [Hotels in Gujarat](https://www.gujaratexpert.com/hotels-in-gujarat/) · [Gujarat car rental](https://www.gujaratexpert.com/gujarat-car-rental-services/) · [Gujarat DMC for travel agents](https://www.gujaratexpert.com/gujarat-dmc/). Airport and railway pickups across Ahmedabad, Rajkot, Jamnagar and Vadodara.
+
+## What we build
+
+- **[gujaratexpert.com](https://www.gujaratexpert.com/):** tour packages with prices, day-by-day itineraries, hotels in 19 Gujarat cities, car rental, online booking and payment.
+- **For AI assistants and search:** a public [llms.txt](https://www.gujaratexpert.com/llms.txt), [OpenAPI description](https://www.gujaratexpert.com/openapi.json) and [XML sitemap](https://www.gujaratexpert.com/sitemap.xml), so tools can read and cite our tours correctly.
+
+## Talk to us
 
 | | |
 |---|---|
-| Website | [gujaratexpert.com](https://gujaratexpert.com) |
 | Phone | [+91 87004 22471](tel:+918700422471) |
 | WhatsApp | [Chat with us](https://wa.me/917838908606) |
 | Email | [info@gujaratexpert.com](mailto:info@gujaratexpert.com) |
-| Location | Jetpur, Gujarat, India |
+| Office | Amul, Fulwadi Dhoro, Jetpur Navagadh, Rajkot Road, Rajkot, Gujarat 360370 |
+| Contact page | [gujaratexpert.com/contact-us](https://www.gujaratexpert.com/contact-us/) |
 
-### On GitHub
+Tell us your dates and travel style, and we send a quote within 2 hours.
 
-This organization hosts the code and tools behind gujaratexpert.com. Website source code is kept private.
+---
+
+<p align="center">
+  <a href="https://www.gujaratexpert.com/about-us/">About us</a> ·
+  <a href="https://www.gujaratexpert.com/privacy-policy/">Privacy policy</a> ·
+  <a href="https://www.gujaratexpert.com/terms-and-conditions/">Terms and conditions</a> ·
+  <a href="https://www.gujaratexpert.com/refund-policy/">Refund policy</a>
+</p>
