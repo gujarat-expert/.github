@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:dc2626,100:7c2d12&height=170&section=header&text=Gujarat%20Expert&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Dwarka%20%C2%B7%20Somnath%20%C2%B7%20Gir%20%C2%B7%20Rann%20of%20Kutch%20%C2%B7%20Statue%20of%20Unity&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Gujarat Expert banner">
-
 <p align="center">
   <a href="https://www.gujaratexpert.com/"><img src="https://github.com/gujarat-expert.png" width="150" alt="Gujarat Expert logo"></a>
 </p>
@@ -7,10 +5,6 @@
 <h1 align="center">Gujarat Expert</h1>
 
 <p align="center"><b>Gujarat tours, pilgrimages and holidays, planned by locals who live here. Since 2010.</b></p>
-
-<p align="center">
-  <a href="https://www.gujaratexpert.com/"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=EA580C&center=true&vCenter=true&width=620&lines=%F0%9F%9B%95+Dwarka+%26+Somnath+darshan;%F0%9F%A6%81+Gir+lion+safari;%F0%9F%8F%9C%EF%B8%8F+Rann+Utsav+in+white+desert;%F0%9F%97%BF+Statue+of+Unity+trips;%F0%9F%9A%97+Own+cabs+with+local+drivers" alt="Dwarka, Somnath, Gir, Rann Utsav, Statue of Unity"></a>
-</p>
 
 <p align="center">
   <sub>🏛️ Gujarat Tourism registered &nbsp;·&nbsp; 🏆 Excellence Award 2021 &nbsp;·&nbsp; ⭐ 4.5 on Google &nbsp;·&nbsp; 🙏 12,000+ travellers since 2010</sub>
@@ -31,43 +25,6 @@
   <a href="https://www.pinterest.com/gujarattourim/"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" alt="Pinterest" height="22"></a>
   <a href="https://play.google.com/store/apps/details?id=com.gujarat.expert"><img src="https://img.shields.io/badge/Android_app-3DDC84?style=flat-square&logo=googleplay&logoColor=white" alt="Android app" height="22"></a>
 </p>
-
-## 🙏 About us
-
-**Gujarat Expert** is an award-winning, **Gujarat Tourism-registered** travel agency and tour operator from Jetpur, Rajkot district, that works only within Gujarat. Founded by **Ashish Prasad** in 2010, we have spent 16+ years planning trips for 12,000+ travellers: families, couples, senior citizens, pilgrims and private groups.
-
-- **Spiritual journeys:** Dwarka, Somnath, Nageshwar, Panch Dwarka, Jyotirlinga circuits, Jain and Buddhist heritage routes
-- **Wildlife:** Gir National Park lion safari, Devalia and Gujarat wildlife sanctuaries
-- **Culture and landscapes:** Rann of Kutch and Rann Utsav, Statue of Unity at Ekta Nagar, Ahmedabad, Diu, Jamnagar, Porbandar, Palitana
-- **Our own fleet** (sedans, Innova, Tempo Traveller) with local drivers, direct hotel partners, and 24/7 WhatsApp support during the trip
-- A team of around 12 people, speaking Gujarati, Hindi and English
-
-✅ Registered with Gujarat Tourism · ✅ Award-winning local tour operator · ✅ 24/7 support and best prices
-
-## 💎 Why travel with us
-
-<table>
-<tr>
-<td align="center" width="25%">🏡<br><b>Local experts</b><br><sub>Based in Jetpur, Saurashtra. Gujarat only.</sub></td>
-<td align="center" width="25%">🚗<br><b>Own fleet</b><br><sub>Sedan, Innova, Tempo Traveller with local drivers</sub></td>
-<td align="center" width="25%">🧘<br><b>Pilgrim friendly</b><br><sub>Darshan timings, senior citizens and families</sub></td>
-<td align="center" width="25%">🕑<br><b>24/7 support</b><br><sub>WhatsApp and call, on the road with you</sub></td>
-</tr>
-</table>
-
-## 🌟 Trusted & reviewed
-
-| | |
-|---|---|
-| ⭐ Google reviews | [★★★★½ 4.5/5 · Read our Google reviews](https://maps.app.goo.gl/v3oKRC344nTpe3Kv7) |
-| 🦉 TripAdvisor | [Read our TripAdvisor reviews](https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html) |
-| 💬 Guest reviews | [12,000+ happy travellers · Real guest reviews](https://www.gujaratexpert.com/reviews/) |
-| 🏆 Award | Winner · Excellence Award 2021 |
-| 🏛️ Registered with | Gujarat Tourism |
-
-<a href="https://maps.app.goo.gl/v3oKRC344nTpe3Kv7"><img src="https://img.shields.io/badge/Google-4.5★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.5 rating"></a>
-<a href="https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html"><img src="https://img.shields.io/badge/TripAdvisor-Reviews-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=white" alt="TripAdvisor reviews"></a>
-<a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Gujarat_Tourism-Registered-15803d?style=for-the-badge" alt="Registered with Gujarat Tourism"></a>
 
 ## 🔥 Most booked packages
 
@@ -100,6 +57,43 @@
 | [Gujarat Desert Beach Tour](https://www.gujaratexpert.com/gujarat-desert-beach-tour/) | 5 Days / 4 Nights |
 
 **Day tours (per vehicle):** Dwarka from ₹3,500 · Sasan Gir from ₹4,500 · Rann Utsav Kutch from ₹2,500 · Vadodara from ₹8,500 · [All Gujarat packages →](https://www.gujaratexpert.com/gujarat-tour-packages/)
+
+## 🌟 Trusted & reviewed
+
+| | |
+|---|---|
+| ⭐ Google reviews | [★★★★½ 4.5/5 · Read our Google reviews](https://maps.app.goo.gl/v3oKRC344nTpe3Kv7) |
+| 🦉 TripAdvisor | [Read our TripAdvisor reviews](https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html) |
+| 💬 Guest reviews | [12,000+ happy travellers · Real guest reviews](https://www.gujaratexpert.com/reviews/) |
+| 🏆 Award | Winner · Excellence Award 2021 |
+| 🏛️ Registered with | Gujarat Tourism |
+
+<a href="https://maps.app.goo.gl/v3oKRC344nTpe3Kv7"><img src="https://img.shields.io/badge/Google-4.5★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.5 rating"></a>
+<a href="https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html"><img src="https://img.shields.io/badge/TripAdvisor-Reviews-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=white" alt="TripAdvisor reviews"></a>
+<a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Gujarat_Tourism-Registered-15803d?style=for-the-badge" alt="Registered with Gujarat Tourism"></a>
+
+## 🙏 About us
+
+**Gujarat Expert** is an award-winning, **Gujarat Tourism-registered** travel agency and tour operator from Jetpur, Rajkot district, that works only within Gujarat. Founded by **Ashish Prasad** in 2010, we have spent 16+ years planning trips for 12,000+ travellers: families, couples, senior citizens, pilgrims and private groups.
+
+- **Spiritual journeys:** Dwarka, Somnath, Nageshwar, Panch Dwarka, Jyotirlinga circuits, Jain and Buddhist heritage routes
+- **Wildlife:** Gir National Park lion safari, Devalia and Gujarat wildlife sanctuaries
+- **Culture and landscapes:** Rann of Kutch and Rann Utsav, Statue of Unity at Ekta Nagar, Ahmedabad, Diu, Jamnagar, Porbandar, Palitana
+- **Our own fleet** (sedans, Innova, Tempo Traveller) with local drivers, direct hotel partners, and 24/7 WhatsApp support during the trip
+- A team of around 12 people, speaking Gujarati, Hindi and English
+
+✅ Registered with Gujarat Tourism · ✅ Award-winning local tour operator · ✅ 24/7 support and best prices
+
+## 💎 Why travel with us
+
+<table>
+<tr>
+<td align="center" width="25%">🏡<br><b>Local experts</b><br><sub>Based in Jetpur, Saurashtra. Gujarat only.</sub></td>
+<td align="center" width="25%">🚗<br><b>Own fleet</b><br><sub>Sedan, Innova, Tempo Traveller with local drivers</sub></td>
+<td align="center" width="25%">🧘<br><b>Pilgrim friendly</b><br><sub>Darshan timings, senior citizens and families</sub></td>
+<td align="center" width="25%">🕑<br><b>24/7 support</b><br><sub>WhatsApp and call, on the road with you</sub></td>
+</tr>
+</table>
 
 ## 🗺️ More places we cover
 
@@ -142,5 +136,3 @@ Tell us your dates and travel style, and we send a quote within 2 hours.
   <a href="https://www.gujaratexpert.com/terms-and-conditions/">Terms and conditions</a> ·
   <a href="https://www.gujaratexpert.com/refund-policy/">Refund policy</a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c2d12,50:dc2626,100:f97316&height=110&section=footer" width="100%" alt="">
