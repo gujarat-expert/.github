@@ -23,13 +23,15 @@
 
 ## About us
 
-**Gujarat Expert** is a travel agency and tour operator from Jetpur, Rajkot district, that works only within Gujarat. Founded by **Ashish Prasad** in 2010, we have spent 16+ years planning trips for 12,000+ travellers: families, couples, senior citizens, pilgrims and private groups.
+**Gujarat Expert** is an award-winning, **Gujarat Tourism-registered** travel agency and tour operator from Jetpur, Rajkot district, that works only within Gujarat. Founded by **Ashish Prasad** in 2010, we have spent 16+ years planning trips for 12,000+ travellers: families, couples, senior citizens, pilgrims and private groups.
 
 - **Spiritual journeys:** Dwarka, Somnath, Nageshwar, Panch Dwarka, Jyotirlinga circuits, Jain and Buddhist heritage routes
 - **Wildlife:** Gir National Park lion safari, Devalia and Gujarat wildlife sanctuaries
 - **Culture and landscapes:** Rann of Kutch and Rann Utsav, Statue of Unity at Ekta Nagar, Ahmedabad, Diu, Jamnagar, Porbandar, Palitana
 - **Our own fleet** (sedans, Innova, Tempo Traveller) with local drivers, direct hotel partners, and 24/7 WhatsApp support during the trip
 - A team of around 12 people, speaking Gujarati, Hindi and English
+
+✅ Registered with Gujarat Tourism · ✅ Award-winning local tour operator · ✅ 24/7 support and best prices
 
 ## Where we take you
 
