@@ -13,10 +13,16 @@
 </p>
 
 <p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.gujarat.expert"><img src="https://img.shields.io/badge/Android_App-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
+</p>
+
+<p align="center">
   <a href="https://www.instagram.com/gujaratexpert/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.facebook.com/GujaratExpert/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://www.youtube.com/@gujaratexpert4064"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://x.com/GujaratExpert"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.linkedin.com/in/gujaratexpert"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.pinterest.com/gujarattourim/"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white" alt="Pinterest"></a>
   <a href="https://github.com/login?return_to=%2Fgujarat-expert"><img src="https://img.shields.io/github/followers/gujarat-expert?label=Follow%20on%20GitHub&style=social&logo=github" alt="Follow on GitHub"></a>
 </p>
 
@@ -52,7 +58,8 @@
 ## What we build
 
 - **[gujaratexpert.com](https://www.gujaratexpert.com/):** tour packages with prices, day-by-day itineraries, hotels in 19 Gujarat cities, car rental, online booking and payment.
-- **For AI assistants and search:** a public [llms.txt](https://www.gujaratexpert.com/llms.txt), [OpenAPI description](https://www.gujaratexpert.com/openapi.json) and [XML sitemap](https://www.gujaratexpert.com/sitemap.xml), so tools can read and cite our tours correctly.
+- **[Android app](https://play.google.com/store/apps/details?id=com.gujarat.expert)** on Google Play: browse Gujarat tour packages, talk to our team and book from the phone.
+- **For AI assistants and search:** a public [llms.txt](https://www.gujaratexpert.com/llms.txt), [llms-full.txt](https://www.gujaratexpert.com/llms-full.txt), [OpenAPI description](https://www.gujaratexpert.com/openapi.json) and [XML sitemap](https://www.gujaratexpert.com/sitemap.xml), so tools can read and cite our tours correctly.
 
 ## Talk to us
 
