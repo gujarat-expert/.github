@@ -44,7 +44,53 @@
 
 ✅ Registered with Gujarat Tourism · ✅ Award-winning local tour operator · ✅ 24/7 support and best prices
 
-## Where we take you
+## Trusted & reviewed
+
+| | |
+|---|---|
+| ⭐ Google reviews | [★★★★½ 4.5/5 · Read our Google reviews](https://maps.app.goo.gl/v3oKRC344nTpe3Kv7) |
+| 🦉 TripAdvisor | [Read our TripAdvisor reviews](https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html) |
+| 💬 Guest reviews | [12,000+ happy travellers · Real guest reviews](https://www.gujaratexpert.com/reviews/) |
+| 🏆 Award | Winner · Excellence Award 2021 |
+| 🏛️ Registered with | Gujarat Tourism |
+
+<a href="https://maps.app.goo.gl/v3oKRC344nTpe3Kv7"><img src="https://img.shields.io/badge/Google-4.5★_rating-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google 4.5 rating"></a>
+<a href="https://www.tripadvisor.in/Attraction_Review-g660181-d19823022-Reviews-Gujarat_Expert-Rajkot_Rajkot_District_Gujarat.html"><img src="https://img.shields.io/badge/TripAdvisor-Reviews-34E0A1?style=for-the-badge&logo=tripadvisor&logoColor=white" alt="TripAdvisor reviews"></a>
+<a href="https://www.gujaratexpert.com/"><img src="https://img.shields.io/badge/Gujarat_Tourism-Registered-15803d?style=for-the-badge" alt="Registered with Gujarat Tourism"></a>
+
+## Most booked packages
+
+### 🛕 Dwarka · Somnath pilgrimage
+
+| Package | Duration |
+|---|---|
+| [Dwarka Somnath Tour](https://www.gujaratexpert.com/dwarka-somnath-tour-package/) | 3 Days / 2 Nights |
+| [Dwarka Somnath Porbandar Tour](https://www.gujaratexpert.com/dwarka-somnath-porbandar-tour/) | 3 Days / 2 Nights |
+| [Dwarka Somnath Gir Diu Tour](https://www.gujaratexpert.com/dwarka-somnath-gir-diu-tour/) | 5 Days / 4 Nights |
+| [Dwarka Somnath with Statue of Unity](https://www.gujaratexpert.com/dwarka-somnath-with-statue-of-unity/) | 8 Days / 7 Nights |
+| [Panch Dwarka Yatra](https://www.gujaratexpert.com/panch-dwarka-tour/) | 9 Days / 8 Nights |
+
+### 🦁 Gir · Saurashtra · Wildlife
+
+| Package | Duration |
+|---|---|
+| [Saurashtra Darshan Tour](https://www.gujaratexpert.com/saurashtra-tour-package/) | 7 Days / 6 Nights |
+| [Gir Jungle Safari](https://www.gujaratexpert.com/gir-jungle-safari/) | 3 Days / 2 Nights |
+| [Ahmedabad Gir Weekend Tour](https://www.gujaratexpert.com/ahmedabad-gir-weekend-tour/) | 3 Days / 2 Nights |
+| [Gujarat Wildlife Safari Tour](https://www.gujaratexpert.com/gujarat-wildlife-safari/) | 6 Days / 5 Nights |
+
+### 🏜️ Rann Utsav · Kutch
+
+| Package | Duration |
+|---|---|
+| [2 Days Rann Utsav Tour](https://www.gujaratexpert.com/2-days-rann-utsav-tour/) | 2 Days / 1 Night |
+| [3 Days Rann Utsav Tour](https://www.gujaratexpert.com/3-days-rann-utsav-tour/) | 3 Days / 2 Nights |
+| [Best of Kutch Tour](https://www.gujaratexpert.com/best-kutch-tour/) | 6 Days / 5 Nights |
+| [Gujarat Desert Beach Tour](https://www.gujaratexpert.com/gujarat-desert-beach-tour/) | 5 Days / 4 Nights |
+
+**Day tours (per vehicle):** Dwarka from ₹3,500 · Sasan Gir from ₹4,500 · Rann Utsav Kutch from ₹2,500 · Vadodara from ₹8,500 · [All Gujarat packages →](https://www.gujaratexpert.com/gujarat-tour-packages/)
+
+## More places we cover
 
 | Pilgrimage | Gujarat holidays | Wildlife, desert and more |
 |---|---|---|
